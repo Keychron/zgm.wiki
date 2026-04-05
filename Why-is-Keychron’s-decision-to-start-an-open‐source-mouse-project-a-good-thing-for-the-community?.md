@@ -21,7 +21,23 @@ Good ideas from the community can be translated into real products much faster t
 Users benefit from high-quality, production-ready hardware, not just prototypes
 
 👉 In other words, most open-source hardware struggles with execution and manufacturing—but Keychron can bridge that gap by turning community-driven ideas into well-built, widely available mice at scale.
+## Breaks the “closed gaming mouse software” problem
 
+Most mouse software today:
+
+Is proprietary
+Windows-only or poorly cross-platform
+Hard to extend or fix
+
+We already see the pain point from community tools like a third-party mouse software updater built just to compensate for missing features
+
+An open-source mouse project can:
+
+Let users modify firmware directly
+Enable Linux/macOS support
+Remove reliance on vendor apps
+
+👉 That’s a direct quality-of-life improvement for power users.
 ## **Transparency → trust (especially for hardware)**
 Open-source firmware means:
 
